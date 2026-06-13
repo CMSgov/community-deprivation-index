@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-06-13T16:42:00Z",
+  "_captured_run_id": "r_019ec1e12f717821818620a1c204836b",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote WEIGHTED_ACS_VALUES (10 rows, 3 columns).",
+    "NOTE: Wrote ACS_DATA_SUPPRESS_BG (3 rows, 2 columns).",
+    "NOTE: Standardized 10 rows, 1 variables.",
+    "NOTE: Wrote CDI_NATRANK (13 rows, 2 columns).",
+    "NOTE: PROC PRINT completed: 13 observations printed, 2 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

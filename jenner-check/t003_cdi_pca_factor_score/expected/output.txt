@@ -1,0 +1,57 @@
+
+Eigenvalues of the Correlation Matrix
+             Eigenvalue   Difference   Proportion   Cumulative
+  Factor 1       5.5948       5.2929       0.9325       0.9325
+  Factor 2       0.3019       0.2221       0.0503       0.9828
+  Factor 3       0.0798       0.0648       0.0133       0.9961
+  Factor 4       0.0149       0.0076       0.0025       0.9986
+  Factor 5       0.0074       0.0061       0.0012       0.9998
+  Factor 6       0.0013       0.0000       0.0002       1.0000
+
+Factor Pattern
+                Factor1
+Educ_12less_perc_shrunk     0.9765
+Unemp_perc_shrunk     0.8843
+Fam_bel_pov_perc_shrunk     0.9909
+No_ins_perc_shrunk     0.9661
+Pop_bel_150_pov_perc_shrunk     0.9896
+One_par_hhld_perc_shrunk     0.9823
+
+Final Communality Estimates
+Educ_12less_perc_shrunk     0.9535
+Unemp_perc_shrunk     0.7819
+Fam_bel_pov_perc_shrunk     0.9819
+No_ins_perc_shrunk     0.9333
+Pop_bel_150_pov_perc_shrunk     0.9792
+One_par_hhld_perc_shrunk     0.9648
+
+Variance Explained by Each Factor
+SS Loadings              5.5948
+Proportion Var           0.9325
+Cumulative Var           0.9325
+                                       CDI factor-score coefficients (one factor)                                       
+
+
+  Obs                     VARIABLE     SCORE
+-----  ---------------------------  --------
+    1  Educ_12less_perc_shrunk      0.412838
+    2  Unemp_perc_shrunk            0.373848
+    3  Fam_bel_pov_perc_shrunk      0.418929
+    4  No_ins_perc_shrunk           0.408434
+    5  Pop_bel_150_pov_perc_shrunk  0.418363
+    6  One_par_hhld_perc_shrunk     0.415277
+
+                                        Standardized CDI inputs (mean 0, std 1)                                         
+
+                                                  The MEANS Procedure
+
+ Variable                           N           Mean        Std Dev        Minimum        Maximum
+ ------------------------------------------------------------------------------------------------
+ Educ_12less_perc_shrunk           10      0.0000000      1.0000000     -0.9975865      1.7657282
+ Unemp_perc_shrunk                 10     -0.0000000      1.0000000     -1.3009476      1.4074309
+ Fam_bel_pov_perc_shrunk           10     -0.0000000      1.0000000     -1.1064910      1.5886618
+ No_ins_perc_shrunk                10     -0.0000000      1.0000000     -1.2234736      1.4608640
+ Pop_bel_150_pov_perc_shrunk       10      0.0000000      1.0000000     -1.0337417      1.7174549
+ One_par_hhld_perc_shrunk          10      0.0000000      1.0000000     -1.0470282      1.7494336
+ ------------------------------------------------------------------------------------------------
+

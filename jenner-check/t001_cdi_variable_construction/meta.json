@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_cdi_variable_construction",
+  "source_file": "cdi_construction_s1.sas",
+  "source_blob_sha": "64853ebcb2402fc6a5f2821670158035a138da2d",
+  "source_commit": "6a1cd08a0c07d6bce23844c997218be836f5ab61",
+  "tier": "real_data",
+  "notes": "Step-1 block-group variable construction: a 10-row Census 5-year-estimate sample (column names are the repo's own ACS codes B15003_*, B23025_*, B17010_*, C17002_*, B01001_001, B25032_001, B09019_*), the %calcvars percentage arithmetic for Educ_12less_perc / Unemp_perc / Fam_bel_pov_perc / Pop_bel_150_pov_perc, FIPS_BG put(GEOID,z12.) formatting, the GQ/PH/GQ-PH suppression flagging block, and the PROC CONTENTS/PRINT/FREQ checks. Substitution: the external <PATH-TO-INPUT-CENSUS-CSV-DATA> %impcsv PROC IMPORT replaced by an inline DATALINES sample so the bundle is self-contained. MOE-propagation %moe* macros are out of scope for this bundle."
+}

@@ -1,0 +1,35 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA BG_raw
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: Read 10 rows from DATALINES.
+NOTE: Wrote BG_raw (10 rows, 18 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to block-group Census sample.
+NOTE: Option TITLE2 changed to Contents.
+NOTE: PROC CONTENTS data=BG_raw
+
+NOTE: PROC CONTENTS completed: 10 observations, 18 variables
+NOTE: DATA BG_vars
+
+
+NOTE: Read 10 rows from BG_raw.
+NOTE: Wrote BG_vars (10 rows, 27 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to cdi block-group variables.
+NOTE: Option TITLE2 changed to Abbrev Print.
+NOTE: PROC PRINT data=BG_vars
+
+NOTE: PROC PRINT completed: 10 observations printed, 8 variables
+NOTE: Option TITLE2 changed to Suppression Flags.
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_suppression_flag.spec.json
+NOTE: PROC FREQ statement used.
