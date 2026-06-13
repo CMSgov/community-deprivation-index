@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_cdi_empirical_bayes_shrinkage",
+  "source_file": "cdi_construction_s1.sas",
+  "source_blob_sha": "64853ebcb2402fc6a5f2821670158035a138da2d",
+  "source_commit": "6a1cd08a0c07d6bce23844c997218be836f5ab61",
+  "tier": "real_data",
+  "notes": "Step-1 %shrink macro: the PROC SQL tract aggregation (count of block groups per tract + sum of squared block-group-vs-tract differences, joined on substr(FIPS_BG,1,11)=FIPS_TRCT) and the DATA-step Empirical-Bayes shrinkage formula (t2 between-tract variance, s2 = (MOE/1.645)**2 sampling variance, weight w, shrunk value w*v + (1-w)*v_trct, shrunk flag). Driven by an 8-block-group / 3-tract inline DATALINES sample using the repo's own FIPS keys and Unemp_perc/Unemp_perc_moe columns. Substitutions: external libname inputs replaced by inline DATALINES so the bundle is self-contained; the inline end-of-line comments around the if/else block written in block-comment style so they sit between END and ELSE."
+}

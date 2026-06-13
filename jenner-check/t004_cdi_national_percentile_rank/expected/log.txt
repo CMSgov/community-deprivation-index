@@ -1,0 +1,57 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA WEIGHTED_ACS_VALUES
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: Read 10 rows from DATALINES.
+NOTE: Wrote WEIGHTED_ACS_VALUES (10 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA ACS_DATA_SUPPRESS_BG
+
+NOTE: Processing inline DATALINES (3 lines)
+
+NOTE: Read 3 rows from DATALINES.
+NOTE: Wrote ACS_DATA_SUPPRESS_BG (3 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC STANDARD data=WEIGHTED_ACS_VALUES
+
+NOTE: Standardized 10 rows, 1 variables.
+NOTE: Option TITLE changed to CDI raw score scaled to mean 100, std 20.
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: PROC RANK data=CDI_RAW out=Some("CDI") groups=100
+
+
+NOTE: Read 10 rows from /tmp/work/work/9b15b0e5-1c1b-4fb8-b565-5466a220d276/cdi_raw.avro.
+NOTE: Wrote /tmp/work/work/9b15b0e5-1c1b-4fb8-b565-5466a220d276/cdi.avro (10 rows, 4 columns).
+NOTE: PROC RANK elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA CDI
+
+
+NOTE: Read 10 rows from CDI.
+NOTE: Wrote CDI (10 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA CDI_NATRANK
+
+
+NOTE: Read 10 rows from CDI.
+NOTE: Read 13 rows from ACS_DATA_SUPPRESS_BG.
+NOTE: Wrote CDI_NATRANK (13 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Final CDI national ranks (with suppressed block groups re-inserted).
+NOTE: PROC PRINT data=CDI_NATRANK
+
+NOTE: PROC PRINT completed: 13 observations printed, 2 variables

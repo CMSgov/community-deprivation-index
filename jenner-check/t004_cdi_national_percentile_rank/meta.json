@@ -1,0 +1,8 @@
+{
+  "bundle": "t004_cdi_national_percentile_rank",
+  "source_file": "cdi_construction_s2.sas",
+  "source_blob_sha": "3c1d141ae566430c681eba21a24c6d2f15158e56",
+  "source_commit": "6a1cd08a0c07d6bce23844c997218be836f5ab61",
+  "tier": "real_data",
+  "notes": "Step-2 final ranking + table assembly: PROC STANDARD of the raw PCA score to mean 100 / std 20 (the CDI scaling), PROC MEANS to confirm, PROC RANK groups=100 with the +1 shift to a 1-100 percentile, and the final SET that re-inserts suppressed block groups (GQ/PH/GQ-PH carried as CDI_NATRANK via IN= dataset flags) while building the 12-char FIPS_BG and the CDI_NATRANK character column. This reproduces the structure of the repo's shipped CDI_NATRANK.csv. Driven by a 10-block-group score sample and a 3-block-group suppressed sample, both inline DATALINES. Substitution: the libname read of cdi_input_part1 / upstream PROC SQL score step replaced by inline DATALINES samples so the bundle is self-contained."
+}

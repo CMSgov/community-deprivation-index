@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_cdi_pca_factor_score",
+  "source_file": "cdi_construction_s2.sas",
+  "source_blob_sha": "3c1d141ae566430c681eba21a24c6d2f15158e56",
+  "source_commit": "6a1cd08a0c07d6bce23844c997218be836f5ab61",
+  "tier": "real_data",
+  "notes": "Step-2 PCA core: PROC FACTOR with the repo's exact options (score outstat method=principal rotate=none residuals ALL NFACTORS=1) over the shrunk CDI inputs, keeping the SCORE row of the outstat and PROC TRANSPOSE to lay factor-score coefficients out per variable, then PROC STANDARD (mean 0, std 1) and PROC MEANS. Driven by a 10-block-group inline DATALINES sample using the repo's own *_shrunk variable names. Substitution: the libname-based read of cdi_input_part1 replaced by an inline DATALINES sample so the bundle is self-contained."
+}
